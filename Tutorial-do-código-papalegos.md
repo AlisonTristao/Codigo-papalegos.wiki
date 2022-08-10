@@ -11,14 +11,18 @@
 ## Defini os pinos que usamos para controlar os motores
 
 > // right
-> int fd1 = 26;
+> int fd1 = 26; 
 > int fd2 = 27;
+***
+
 > int dpwm = 13;
 >
 > // left
 > int fe1 = 25;
 > int fe2 = 19;
 > int epwm = 21;
+***
+
 
 ## No void loop():
 
